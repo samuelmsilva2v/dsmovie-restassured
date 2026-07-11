@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -m 5 \"http://localhost:8080/movies?size=3\")",
+      "Bash(curl -s -m 5 -u myclientid:myclientsecret -d \"grant_type=password&username=maria@gmail.com&password=123456\" http://localhost:8080/oauth2/token)",
+      "Bash(curl -s -m 5 -u myclientid:myclientsecret -d \"grant_type=password&username=alex@gmail.com&password=123456\" http://localhost:8080/oauth2/token)",
+      "PowerShell(.\\\\mvnw.cmd test \"-Dtest=MovieControllerRA,ScoreControllerRA\" -q)",
+      "PowerShell(try { \\(Get-Command mvn -ErrorAction Stop\\).Source } catch { \"mvn not found\" }; try { \\(Get-Command java -ErrorAction Stop\\).Source; java -version } catch { \"java not found\" })",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(mvn test *)",
+      "PowerShell(Set-Content *)"
+    ]
+  }
+}
